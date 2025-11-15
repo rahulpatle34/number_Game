@@ -8,6 +8,7 @@ let resetBtnEl=document.getElementById("resetBtn")
 
 let randomNum= Math.ceil(Math.random()*50)
 let count = 0;
+
 console.log(randomNum)
 
 console.log(count)
@@ -60,7 +61,7 @@ numEl.value=""
 }
 
 function onReset(){
-  randomNum= Math.ceil(Math.random()*100);
+  randomNum= Math.ceil(Math.random()*50);
   console.log(randomNum)
   count=0;
    resetBtnEl.style.display="none"
